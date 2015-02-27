@@ -1,2 +1,1 @@
-Home
-Meetings
+[Home](https://github.com/navnag/LifeManager/wiki/)
